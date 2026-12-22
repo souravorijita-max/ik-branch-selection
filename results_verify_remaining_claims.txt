@@ -1,0 +1,4 @@
+(1) all branches: 482/684 = 70.47%; generating branch recovered in 150/150 poses; excluding it: 332/534 = 62.17%
+(2) columns ['G', 'P2', 'P3', 'ORACLE', 'RANDOM']
+   raw sign-flip p: {'P3-RANDOM': np.float64(0.0178), 'G-RANDOM': np.float64(0.084), 'P2-P3': np.float64(0.033), 'P2-G': np.float64(0.0036)}
+   Holm-adjusted p (step-down, monotone): {'P2-G': np.float64(0.0144), 'P3-RANDOM': np.float64(0.0533), 'P2-P3': np.float64(0.0661), 'G-RANDOM': np.float64(0.084)}

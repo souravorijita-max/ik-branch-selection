@@ -1,0 +1,15 @@
+== K1 FK, KDL chain vs original model, 2000 random in-limit configurations
+position max 9.097e-13 mm; orientation max 3.650e-08 rad
+
+== K2 IK on the 150 PLAN2 poses (NR_JL, 500 iterations, eps 1e-6); success = converged AND within limits
+seed zero      : success 81/150; reconstruction max 7.44e-04 mm, 1.21e-06 rad; within limits 81/81
+seed start     : success 150/150; reconstruction max 0.00e+00 mm, 2.98e-08 rad; within limits 150/150
+seed random x3 : success 114/150; reconstruction max 9.77e-04 mm, 9.01e-07 rad; within limits 114/114
+
+== K3 task-style paths, sequential seeded IK, from every start vector at [0,-80,80,0,45,0]
+forward  cubic    KDL success 10/10  (failures: IK/accuracy 0, jump 0); max joint step 0.18 deg
+forward  quintic  KDL success 10/10  (failures: IK/accuracy 0, jump 0); max joint step 0.22 deg
+lateral  cubic    KDL success 10/10  (failures: IK/accuracy 0, jump 0); max joint step 0.08 deg
+lateral  quintic  KDL success 10/10  (failures: IK/accuracy 0, jump 0); max joint step 0.10 deg
+circular cubic    KDL success 5/10  (failures: IK/accuracy 5, jump 0); max joint step 0.32 deg
+circular quintic  KDL success 5/10  (failures: IK/accuracy 5, jump 0); max joint step 0.40 deg

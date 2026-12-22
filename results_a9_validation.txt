@@ -1,0 +1,34 @@
+== A9.1 Forward kinematics, 2000 random in-limit configurations
+position error mm: max 1.126e-11  mean 5.607e-12
+orientation error rad: max 1.900e-14  mean 9.149e-15
+start config TCP orig [1159.8036    0.     1197.9464] urdf [1159.8036    0.     1197.9464]
+ready config TCP orig [1088.    0. 1320.] urdf [1088.    0. 1320.]
+A9.1 decision (tol 1e-6 mm, 1e-9 rad): PASS
+limits in URDF match LOWER/UPPER: True
+
+== Paths from the Stage-1 style start configuration, every start vector (10)
+start vectors 10
+
+== A9.2/A9.3 outcome agreement (success = in limits, 0.1 mm, 1e-3 rad, step<=10 deg)
+forward  cubic    original 10/10  independent 10/10  agree 10/10  max joint diff 5.46e-08 deg  viol(orig/ind) 0/0
+forward  quintic  original 10/10  independent 10/10  agree 10/10  max joint diff 6.83e-08 deg  viol(orig/ind) 0/0
+lateral  cubic    original 10/10  independent 10/10  agree 10/10  max joint diff 8.10e-08 deg  viol(orig/ind) 0/0
+lateral  quintic  original 10/10  independent 10/10  agree 10/10  max joint diff 1.01e-07 deg  viol(orig/ind) 0/0
+circular cubic    original 5/10  independent 5/10  agree 10/10  max joint diff 2.51e-07 deg  viol(orig/ind) 5/5
+circular quintic  original 5/10  independent 5/10  agree 10/10  max joint diff 3.12e-07 deg  viol(orig/ind) 5/5
+
+== A9.4 joint velocity and acceleration of feasible runs (5 s, 101 waypoints)
+forward  cubic    n=10 vmax orig 3.6 ind 3.6 deg/s ; amax orig 11.8 ind 11.8 deg/s2 ; max step 0.18/0.18 deg
+forward  quintic  n=10 vmax orig 4.5 ind 4.5 deg/s ; amax orig 11.4 ind 11.4 deg/s2 ; max step 0.22/0.22 deg
+lateral  cubic    n=10 vmax orig 1.6 ind 1.6 deg/s ; amax orig 5.7 ind 5.7 deg/s2 ; max step 0.08/0.08 deg
+lateral  quintic  n=10 vmax orig 2.0 ind 2.0 deg/s ; amax orig 5.5 ind 5.5 deg/s2 ; max step 0.10/0.10 deg
+circular cubic    n=5 vmax orig 6.4 ind 6.4 deg/s ; amax orig 13.1 ind 13.1 deg/s2 ; max step 0.32/0.32 deg
+circular quintic  n=5 vmax orig 8.0 ind 8.0 deg/s ; amax orig 20.5 ind 20.5 deg/s2 ; max step 0.40/0.40 deg
+
+== A9.5 singularity proximity (min singular value of the 6x6 Jacobian, mixed units) and Cartesian reconstruction
+forward  cubic    smin orig 0.3067 ind 0.3067; max Cartesian error mm orig 0.1060 ind 0.1060
+forward  quintic  smin orig 0.3067 ind 0.3067; max Cartesian error mm orig 0.1038 ind 0.1038
+lateral  cubic    smin orig 0.3386 ind 0.3386; max Cartesian error mm orig 0.0880 ind 0.0880
+lateral  quintic  smin orig 0.3386 ind 0.3386; max Cartesian error mm orig 0.0861 ind 0.0861
+circular cubic    smin orig 0.3433 ind 0.3433; max Cartesian error mm orig 0.0750 ind 0.0750
+circular quintic  smin orig 0.3433 ind 0.3433; max Cartesian error mm orig 0.0866 ind 0.0866

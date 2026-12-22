@@ -1,0 +1,64 @@
+
+== nominal: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 17.1
+  MH-RP: +3.60 [+1.45,+5.87]
+  P2-RP: +3.60 [+1.44,+5.81]
+  HOME-RP: +3.27 [+0.89,+5.64]
+  MH-HOME: +0.33 [-1.00,+1.56]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 58%; oracle-RP 6.2 points
+
+== a4 = 0: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 16.9
+  MH-RP: +2.78 [+0.81,+4.81]
+  P2-RP: +2.78 [+0.87,+4.83]
+  HOME-RP: +2.78 [+0.83,+4.74]
+  MH-HOME: +0.00 [-1.33,+1.33]
+  MH-P2: -0.00 [-1.33,+1.33]
+  share of oracle gain recovered by MH: 60%; oracle-RP 4.7 points
+
+== a3 +3%: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 17.2
+  MH-RP: +3.16 [+1.05,+5.35]
+  P2-RP: +3.16 [+1.02,+5.31]
+  HOME-RP: +3.38 [+1.06,+5.65]
+  MH-HOME: -0.22 [-1.56,+1.11]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 52%; oracle-RP 6.0 points
+
+== d4 +3%: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 17.1
+  MH-RP: +2.86 [+0.73,+5.10]
+  P2-RP: +2.86 [+0.71,+4.99]
+  HOME-RP: +2.97 [+0.67,+5.19]
+  MH-HOME: -0.11 [-1.33,+1.00]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 50%; oracle-RP 5.8 points
+
+== a3 -3%: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 16.9
+  MH-RP: +2.52 [+0.41,+4.74]
+  P2-RP: +2.74 [+0.63,+4.89]
+  HOME-RP: +2.30 [+0.07,+4.46]
+  MH-HOME: +0.22 [-1.00,+1.22]
+  MH-P2: -0.22 [-2.22,+1.78]
+  share of oracle gain recovered by MH: 49%; oracle-RP 5.2 points
+
+== d4 -3%: poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 17.1
+  MH-RP: +3.32 [+1.16,+5.61]
+  P2-RP: +3.32 [+1.16,+5.55]
+  HOME-RP: +2.99 [+0.66,+5.39]
+  MH-HOME: +0.33 [-1.11,+1.89]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 54%; oracle-RP 6.1 points
+
+== random +-2% (seed 1): poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 17.2
+  MH-RP: +3.90 [+1.65,+6.19]
+  P2-RP: +3.90 [+1.64,+6.17]
+  HOME-RP: +3.23 [+0.81,+5.60]
+  MH-HOME: +0.67 [-0.67,+2.22]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 61%; oracle-RP 6.3 points
+
+== random +-2% (seed 2): poses used 150 of 150; original start vector recovered in 150; mean vectors per pose 16.8
+  MH-RP: +2.53 [+0.49,+4.70]
+  P2-RP: +2.53 [+0.46,+4.64]
+  HOME-RP: +2.31 [+0.06,+4.48]
+  MH-HOME: +0.22 [-1.00,+1.33]
+  MH-P2: -0.00 [-1.56,+1.78]
+  share of oracle gain recovered by MH: 48%; oracle-RP 5.3 points

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="kr16_type">
+  <group name="manipulator"><chain base_link="base_link" tip_link="tcp"/></group>
+  <group_state name="ready" group="manipulator"><joint name="joint_1" value="0"/><joint name="joint_2" value="-1.5707963267948966"/><joint name="joint_3" value="1.5707963267948966"/><joint name="joint_4" value="0"/><joint name="joint_5" value="0"/><joint name="joint_6" value="0"/></group_state>
+  <disable_collisions link1="base_link" link2="link1" reason="Adjacent"/>
+</robot>
